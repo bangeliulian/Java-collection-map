@@ -1,5 +1,6 @@
-package com.rebing;
+package com.rebing.collection;
 
+import com.rebing.entity.movies;
 import java.util.ArrayList;
 import java.util.Collection;
 

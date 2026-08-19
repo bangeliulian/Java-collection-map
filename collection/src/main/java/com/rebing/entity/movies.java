@@ -1,4 +1,4 @@
-package com.rebing;
+package com.rebing.entity;
 
 public class movies {
 
